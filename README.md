@@ -30,7 +30,8 @@ event-extractor/
 ├── MEMORANDO_TECNICO.md            
 ├── README.md 
 └── srcipts/
-    └── piloto_classificacao.py
+    ├── piloto_classificacao.py         (Classificação de mensagens por assunto)
+    └── piloto_prioridade.py            (Classificação de prioridades)
 ```
 
 ## Instrução para reprodução dos testes
@@ -45,9 +46,10 @@ Instale os pacotes **google-genai** e **python-dotenv**. Exemplo em um sistema l
 pip install google-genai python-dotenv
 ```
 
-Execute o teste em um terminal com o comando:
+Execute os testes desejados em um terminal, com os comandos:
 ```text
 python3 scripts/piloto_classificacao.py
+python3 scripts/piloto_prioridade.py
 ```
 
 <!-- ferramentas utilizadas  -->
