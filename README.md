@@ -2,7 +2,7 @@
 
 **Autor:** Rafael Toledo Fernandes de Souza
 
-**Link para o memorando:** *https://github.com/rafsouza/P1-llm-softex-Public/blob/main/MEMORANDO_TECNICO.md*
+**Link para o memorando:** *https://github.com/rafsouza/P1-llm-softex-Public/blob/p1-avancado/MEMORANDO_TECNICO.md*
 
 <!-- **Link para o vídeo:** -->
 
