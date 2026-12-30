@@ -3,7 +3,7 @@
 
 **De**: Rafael Toledo Fenandes de Souza
 
-**Data**: 28/12/2026
+**Data**: 30/12/2026
 
 **Assunto**: Análise de viabilidade para um caso real
 
