@@ -50,6 +50,7 @@ Execute os testes desejados em um terminal, com os comandos:
 ```text
 python3 scripts/piloto_classificacao.py
 python3 scripts/piloto_prioridade.py
+python3 scripts/piloto_rascunho.py
 ```
 
 <!-- ferramentas utilizadas  -->
