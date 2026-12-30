@@ -31,7 +31,8 @@ event-extractor/
 ├── README.md 
 └── srcipts/
     ├── piloto_classificacao.py         (Classificação de mensagens por assunto)
-    └── piloto_prioridade.py            (Classificação de prioridades)
+    ├── piloto_prioridade.py            (Classificação de prioridades)
+    └── piloto_rascunho.py              (Geração de Rascunho de Resposta)
 ```
 
 ## Instrução para reprodução dos testes
