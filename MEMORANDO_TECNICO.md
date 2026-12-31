@@ -539,7 +539,7 @@ Inclusão da análise técnica de Funcionamento e limitações dos LLMs; evoluç
 Evolução do Prompt de Classificação de mensafens para a versão 3.0, e do Prompt de Classificação de Prioridades para a versão 2.0, com a correção das divergências presentes nas versões anteriores; criação do Prompt de Geração de Rascunho; identificação de riscos e mitigações; recomendação sobre o piloto; ajuste na recomendação por funcionalidade.
 
 ## 10. Uso de IA no desenvolvimento
-Para a construção deste memorando, a IA do Google Gemini foi utilizada para auxiliar o desenvolvimento dos códgos e prompts, construção dos casos de teste e na sugestão de identificação de riscos e recomendações sobre o piloto. Todas as sugestões e recomendações foram revisadas e a maior parte foi reescrita. Todos os códigos foram usados para a geração de casos reais e ajustoados para o correto funcionamento. Nenhum dado foi obtido usando a IA.
+Para a construção deste memorando, a IA do Google Gemini foi utilizada para auxiliar o desenvolvimento dos códigos e prompts, construção dos casos de teste e na sugestão de identificação de riscos e recomendações sobre o piloto. Todas as sugestões e recomendações foram revisadas e a maior parte foi reescrita. Todos os códigos foram usados para a geração de casos reais e ajustados para o correto funcionamento. Nenhum dado foi obtido de maneira simulada.
 
 ## 11. Reflexão Final
 Neste projeto de construção de memorando, houve muito aprendizado principalmente na parte de análise técnica de um problema real. A análise também proporcionou uma boa aprendizagem à respeito do funcionamento das IAs, ajundando na compreensa de quais situações ele deve ou não ser utilizada.
