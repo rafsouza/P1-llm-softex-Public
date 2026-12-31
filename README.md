@@ -4,7 +4,7 @@
 
 **Link para o memorando:** *https://github.com/rafsouza/P1-llm-softex-Public/blob/p1-avancado/MEMORANDO_TECNICO.md*
 
-<!-- **Link para o vídeo:** -->
+**Link para o vídeo:** https://youtu.be/IwnmywIVMoE
 
 Este projeto apresenta um memorando técnico para recomendar onde a inteligência artificial pode ser usada, considerando atividades indicadas por uma instituição de ensino que recebe milhares de mensagens mensais de seus estudantes. 
 O projeto está dividido em três níveis, marcados com tags no GitHub, seguindo a orientação de entrega incremental:
